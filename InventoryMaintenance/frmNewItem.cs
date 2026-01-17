@@ -5,6 +5,8 @@
         public frmNewItem()
         {
             InitializeComponent();
+            this.AcceptButton = btnSave;
+            this.CancelButton = btnCancel;
         }
 
         private InventoryItem item = null!;

@@ -1,3 +1,6 @@
+using System.Drawing.Text;
+using System.Security.Cryptography.X509Certificates;
+
 namespace InventoryMaintenance
 {
     public partial class frmInventoryMaint : Form
@@ -5,6 +8,7 @@ namespace InventoryMaintenance
         public frmInventoryMaint()
         {
             InitializeComponent();
+            this.CancelButton = btnExit;
         }
 
         private List<InventoryItem> items = null!;
@@ -21,8 +25,16 @@ namespace InventoryMaintenance
             cboFilterBy.DataSource = new string[] {
                 "All", "Under $10", "$10 to $50", "Over $50"
             };
+            
+            cboSortBy.DataSource = new string[] 
+            {
+              "ItemNo", "Description", "Price"
+            };
         }
-
+        public void SortBy()
+        {
+            string sortBy =  cboSortBy.Text;
+        }
         private void FillItemListBox()
         {
             lstItems.Items.Clear();
@@ -39,20 +51,39 @@ namespace InventoryMaintenance
                     select item;
             }
 
-            else
+            else if (filter == "Under $10")
             {
                 filteredItems =
                 from item in items
-                where item.Description.StartsWith(filter)
-                orderby item.Description
+                where item.Price < 10m
+                orderby item.Price
                 select item;
             }
 
-                // change code to loop the filteredItems collection
-                foreach (InventoryItem item in items)
-                {
-                    lstItems.Items.Add(item.GetDisplayText());
-                }
+            else if (filter == "$10 to $50")
+            {
+                filteredItems =
+                    from item in items
+                    where (item.Price >= 10m) && (item.Price <= 50m)
+                    orderby item.Price
+                    select item;
+            }
+
+            else if (filter == "Over $50")
+            {
+                filteredItems =
+                    from item in items
+                    where item.Price > 50m
+                    orderby item.Price
+                    select item;
+            }
+
+
+            // change code to loop the filteredItems collection
+            foreach (InventoryItem item in filteredItems)
+            {
+                lstItems.Items.Add(item.GetDisplayText());
+            }
         }
 
         private void btnAdd_Click(object sender, EventArgs e)
@@ -102,5 +133,6 @@ namespace InventoryMaintenance
         {
             FillItemListBox();
         }
+
     }
 }
