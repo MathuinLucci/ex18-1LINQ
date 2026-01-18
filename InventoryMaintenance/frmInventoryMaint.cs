@@ -25,21 +25,18 @@ namespace InventoryMaintenance
             cboFilterBy.DataSource = new string[] {
                 "All", "Under $10", "$10 to $50", "Over $50"
             };
-            
-            cboSortBy.DataSource = new string[] 
+
+            cboSortBy.DataSource = new string[]
             {
-              "ItemNo", "Description", "Price"
+              "ItemNo", "Item", "Price"
             };
-        }
-        public void SortBy()
-        {
-            string sortBy =  cboSortBy.Text;
         }
         private void FillItemListBox()
         {
             lstItems.Items.Clear();
 
-            string filter = cboFilterBy.SelectedValue?.ToString() ?? "";
+            string filter = cboFilterBy.Text;
+            string sortBy = cboSortBy.Text;
             IEnumerable<InventoryItem> filteredItems = null!;
 
             // add items to the filteredItems collection based on FilterBy value
@@ -47,7 +44,6 @@ namespace InventoryMaintenance
             {
                 filteredItems =
                     from item in items
-                    orderby item.Description
                     select item;
             }
 
@@ -56,7 +52,6 @@ namespace InventoryMaintenance
                 filteredItems =
                 from item in items
                 where item.Price < 10m
-                orderby item.Price
                 select item;
             }
 
@@ -65,7 +60,6 @@ namespace InventoryMaintenance
                 filteredItems =
                     from item in items
                     where (item.Price >= 10m) && (item.Price <= 50m)
-                    orderby item.Price
                     select item;
             }
 
@@ -74,6 +68,29 @@ namespace InventoryMaintenance
                 filteredItems =
                     from item in items
                     where item.Price > 50m
+                    select item;
+            }
+
+            //add items to the filteredItems collection based on SortBy value
+
+            if (sortBy == "ItemNo")
+            {
+                filteredItems =
+                    from item in filteredItems
+                    orderby item.ItemNo
+                    select item;
+            }
+            else if (sortBy == "Item")
+            {
+                filteredItems =
+                    from item in filteredItems
+                    orderby item.Description
+                    select item;
+            }
+            else if (sortBy == "Price")
+            {
+                filteredItems =
+                    from item in filteredItems
                     orderby item.Price
                     select item;
             }
@@ -123,16 +140,10 @@ namespace InventoryMaintenance
                 }
             }
         }
+        private void cboFilterBy_SelectedIndexChanged(object sender, EventArgs e) => FillItemListBox();
 
-        private void btnExit_Click(object sender, EventArgs e)
-        {
-            this.Close();
-        }
+        private void btnExit_Click(object sender, EventArgs e) => this.Close();
 
-        private void cboFilterBy_SelectedIndexChanged(object sender, EventArgs e)
-        {
-            FillItemListBox();
-        }
-
+        private void cboSortBy_SelectedIndexChanged(object sender, EventArgs e)=> FillItemListBox();
     }
 }

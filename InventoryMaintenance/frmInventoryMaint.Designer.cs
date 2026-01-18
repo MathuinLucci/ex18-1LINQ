@@ -105,20 +105,19 @@
             // 
             // cboSortBy
             // 
-            cboSortBy.FormattingEnabled = true;
-            cboSortBy.Location = new Point(317, 21);
+            cboSortBy.Location = new Point(333, 21);
             cboSortBy.Name = "cboSortBy";
-            cboSortBy.Size = new Size(151, 28);
-            cboSortBy.TabIndex = 5;
+            cboSortBy.Size = new Size(121, 28);
+            cboSortBy.TabIndex = 1;
+            cboSortBy.SelectedIndexChanged += cboSortBy_SelectedIndexChanged;
             // 
             // lblSortBy
             // 
-            lblSortBy.AutoSize = true;
-            lblSortBy.Location = new Point(252, 24);
+            lblSortBy.Location = new Point(277, 24);
             lblSortBy.Name = "lblSortBy";
-            lblSortBy.Size = new Size(59, 20);
-            lblSortBy.TabIndex = 6;
-            lblSortBy.Text = "Sort by:";
+            lblSortBy.Size = new Size(59, 23);
+            lblSortBy.TabIndex = 0;
+            lblSortBy.Text = "Sort By:";
             // 
             // frmInventoryMaint
             // 
