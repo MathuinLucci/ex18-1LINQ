@@ -14,7 +14,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("InventoryMaintenance")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+e84cbe9f5ffbcd67d2740ef6da75da28ca4dc6a5")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+66d541c146b2dc1a2812b1f33c8614ac6bf33194")]
 [assembly: System.Reflection.AssemblyProductAttribute("InventoryMaintenance")]
 [assembly: System.Reflection.AssemblyTitleAttribute("InventoryMaintenance")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

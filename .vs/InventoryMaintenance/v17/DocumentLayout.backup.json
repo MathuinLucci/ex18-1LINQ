@@ -1,0 +1,92 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{59352AB2-9C24-4EAD-B620-8DAADC6708BB}|InventoryMaintenance\\InventoryMaintenance.csproj|c:\\users\\user\\desktop\\class stuff\\year2\\c#\\review exercises\\ch18\\inventorymaintenance\\inventorymaintenance\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59352AB2-9C24-4EAD-B620-8DAADC6708BB}|InventoryMaintenance\\InventoryMaintenance.csproj|solutionrelative:inventorymaintenance\\inventoryitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59352AB2-9C24-4EAD-B620-8DAADC6708BB}|InventoryMaintenance\\InventoryMaintenance.csproj|c:\\users\\user\\desktop\\class stuff\\year2\\c#\\review exercises\\ch18\\inventorymaintenance\\inventorymaintenance\\frminventorymaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{59352AB2-9C24-4EAD-B620-8DAADC6708BB}|InventoryMaintenance\\InventoryMaintenance.csproj|solutionrelative:inventorymaintenance\\frminventorymaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59352AB2-9C24-4EAD-B620-8DAADC6708BB}|InventoryMaintenance\\InventoryMaintenance.csproj|c:\\users\\user\\desktop\\class stuff\\year2\\c#\\review exercises\\ch18\\inventorymaintenance\\inventorymaintenance\\inventoryitems.txt||{8B382828-6202-11D1-8870-0000F87579D2}",
+      "RelativeMoniker": "D:0:0:{59352AB2-9C24-4EAD-B620-8DAADC6708BB}|InventoryMaintenance\\InventoryMaintenance.csproj|solutionrelative:inventorymaintenance\\inventoryitems.txt||{8B382828-6202-11D1-8870-0000F87579D2}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{59352AB2-9C24-4EAD-B620-8DAADC6708BB}|InventoryMaintenance\\InventoryMaintenance.csproj|C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\inventorymaintenance\\frminventorymaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{59352AB2-9C24-4EAD-B620-8DAADC6708BB}|InventoryMaintenance\\InventoryMaintenance.csproj|solutionrelative:inventorymaintenance\\frminventorymaint.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 5,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{cce594b6-0c39-4442-ba28-10c64ac7e89f}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "frmInventoryMaint.cs [Design]",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\InventoryMaintenance\\frmInventoryMaint.cs",
+              "RelativeDocumentMoniker": "InventoryMaintenance\\frmInventoryMaint.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\InventoryMaintenance\\frmInventoryMaint.cs [Design]",
+              "RelativeToolTip": "InventoryMaintenance\\frmInventoryMaint.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-18T00:34:42.761Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "InventoryItems.txt",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\InventoryMaintenance\\InventoryItems.txt",
+              "RelativeDocumentMoniker": "InventoryMaintenance\\InventoryItems.txt",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\InventoryMaintenance\\InventoryItems.txt",
+              "RelativeToolTip": "InventoryMaintenance\\InventoryItems.txt",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABIAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003109|",
+              "WhenOpened": "2026-01-17T23:33:45.247Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "frmInventoryMaint.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\InventoryMaintenance\\frmInventoryMaint.cs",
+              "RelativeDocumentMoniker": "InventoryMaintenance\\frmInventoryMaint.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\InventoryMaintenance\\frmInventoryMaint.cs",
+              "RelativeToolTip": "InventoryMaintenance\\frmInventoryMaint.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAJQAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:03:25.337Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "InventoryItem.cs",
+              "DocumentMoniker": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\InventoryMaintenance\\InventoryItem.cs",
+              "RelativeDocumentMoniker": "InventoryMaintenance\\InventoryItem.cs",
+              "ToolTip": "C:\\Users\\User\\Desktop\\Class Stuff\\year2\\C#\\Review Exercises\\ch18\\InventoryMaintenance\\InventoryMaintenance\\InventoryItem.cs",
+              "RelativeToolTip": "InventoryMaintenance\\InventoryItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABQAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-01-17T22:00:30.999Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
